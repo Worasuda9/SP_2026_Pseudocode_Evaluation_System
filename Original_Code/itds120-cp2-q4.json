@@ -1,0 +1,163 @@
+[
+    {
+        "User ID": "001",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "",
+            "A = []",
+            "",
+            "while True:",
+            "    x = input()",
+            "    if x == '-1':",
+            "        break",
+            "    A.append(x)",
+            "",
+            "A.sort(reverse = True)",
+            "",
+            "print(f'- {A[2]}')",
+            "print(f'- {A[1]}')",
+            "print(f'- {A[0]}')",
+            "",
+            "    ",
+            ""
+        ]
+    },
+    {
+        "User ID": "002",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "",
+            "",
+            "l=[]",
+            "while True:",
+            "    a=int(input())",
+            "    if a==-1:",
+            "        break",
+            "    l.append(a)   ",
+            "l.sort(reverse=True)",
+            "for i in range(3):",
+            "    print(\"- \",end=\"\")",
+            "    print(l[2-i])"
+        ]
+    },
+    {
+        "User ID": "008",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "a=[]",
+            "while True:",
+            "    n = input()",
+            "    if n =='-1':",
+            "        break",
+            "    n = int(n)",
+            "    a.append(n)",
+            "a.sort(reverse=True)",
+            "print('-',a[2])",
+            "print('-',a[1])",
+            "print('-',a[0])"
+        ]
+    },
+    {
+        "User ID": "012",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "team = []",
+            "while True:",
+            "    a = input()",
+            "    if a == '-1':",
+            "        break",
+            "    team.append(a)",
+            "team.sort(reverse=True)",
+            "for i in range(1):",
+            "    print(f'- {team[2]}')",
+            "    print(f'- {team[1]}')",
+            "    print(f'- {team[0]}')  ",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    },
+    {
+        "User ID": "032",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "a = []",
+            "while True:",
+            "    num = int(input())",
+            "    if num == -1:",
+            "        break",
+            "    a.append(num)",
+            "    a.sort()",
+            "    ",
+            "print('-',*a[ 3:4])",
+            "print('-',*a[ 4:5])",
+            "print('-',*a[ 5:6])"
+        ]
+    },
+    {
+        "User ID": "072",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "list1 = []",
+            "",
+            "while True:",
+            "    sc = input()",
+            "    if sc == \"-1\":",
+            "        break",
+            "    list1.append(sc)",
+            "    list1.sort()",
+            "",
+            "counted = []",
+            "",
+            "for i in range(3,len(list1)):",
+            "    sc = list1[i]",
+            "    if sc not in counted:",
+            "        count = 0",
+            "        for j in range(3,len(list1)):",
+            "            if list1[j] == sc:",
+            "                count += 0",
+            "        counted.append(sc)",
+            "        print(f\"- {sc}\")"
+        ]
+    }
+]

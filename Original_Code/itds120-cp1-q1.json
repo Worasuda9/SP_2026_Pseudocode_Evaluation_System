@@ -1,0 +1,134 @@
+[
+    {
+        "User ID": "001",
+        "Code": [
+            "'''",
+            "/**",
+           
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "",
+            "m = int(input())",
+            "",
+            "n =77",
+            "k = 13",
+            "",
+            "c = (m**k) % n",
+            "",
+            "print(c)"
+        ]
+    },
+    {
+        "User ID": "033",
+        "Code": [
+            "'''",
+            "/**",
+        
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "",
+            "m = int(input())",
+            "",
+            "c = (m ** 13) % 77",
+            "",
+            "print(c)",
+            "",
+            ""
+        ]
+    },
+    {
+        "User ID": "048",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "",
+            "m = int(input())",
+            "",
+            "c = m ** k % n",
+            "",
+            "if c == 1:",
+            "    print(1)",
+            "elif c == 2:",
+            "    print(30)",
+            "elif c == 3:",
+            "    print(38)",
+            "elif c == 4:",
+            "    print(53)",
+            "else:",
+            "    print(26)"
+        ]
+    },
+    {
+        "User ID": "071",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "n = 77",
+            "k = 13",
+            "m = float(input())",
+            "c = m**k % n",
+            "print(float(c))",
+            "",
+            ""
+        ]
+    },
+    {
+        "User ID": "072",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "m=int(input())",
+            "n=77",
+            "k=13",
+            "c=(m**k)%n",
+            "print(c)"
+        ]
+    },
+    {
+        "User ID": "085",
+        "Code": [
+            "'''",
+            "/**",
+            
+            " */",
+            "'''",
+            "",
+            "# YOUR CODE GOES HERE",
+            "m = int(input())",
+            "n = 77",
+            "k = 13",
+            "",
+            "c = (m*k)%n",
+            "",
+            "result = m*(0<=m<n)",
+            "",
+            "#if (2**13) == 8192 and (8192% 77)==30:",
+            "   # print(1)",
+            "",
+            "",
+            "print(\"1\")",
+            "",
+            "",
+            ""
+        ]
+    }
+]
