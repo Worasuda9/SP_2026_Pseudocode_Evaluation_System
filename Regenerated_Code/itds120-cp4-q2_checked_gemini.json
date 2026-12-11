@@ -1,0 +1,107 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode to Code": [
+      "with open('input.txt', 'r') as f:",
+      "    rows = f.readlines()",
+      "",
+      "processed_rows = []",
+      "for row in rows:",
+      "    clean_row = row.replace(',', ' ').split()",
+      "    numbers = [int(n) for n in clean_row]",
+      "    squared_numbers = [str(n**2) for n in numbers]",
+      "    processed_rows.append(','.join(squared_numbers))",
+      "",
+      "with open('output.txt', 'w') as f:",
+      "    for row in processed_rows:",
+      "        f.write(row + '\\n')",
+      "",
+      "with open('output.txt', 'r') as f:",
+      "    content = f.read()",
+      "    print(content)"
+    ]
+  },
+  {
+    "User ID": "008",
+    "Pseudocode to Code": [
+      "with open('input.txt', 'r') as file:",
+      "    lines = file.readlines()",
+      "",
+      "numbers = [int(line.strip()) for line in lines]",
+      "squares = [n**2 for n in numbers]",
+      "",
+      "with open('output.txt', 'w') as file:",
+      "    file.write('output.txt')"
+    ]
+  },
+  {
+    "User ID": "013",
+    "Pseudocode to Code": [
+      "import sys",
+      "",
+      "lines = sys.stdin.readlines()",
+      "",
+      "groups = []",
+      "for line in lines:",
+      "    numbers = [int(x) for x in line.split()]",
+      "    groups.append(numbers)",
+      "",
+      "with open('output.txt', 'w') as f:",
+      "    for group in groups:",
+      "        for number in group:",
+      "            square = number ** 2",
+      "            f.write(str(square) + ',\\n')",
+      "",
+      "with open('output.txt', 'r') as f:",
+      "    print(f.read())"
+    ]
+  },
+  {
+    "User ID": "014",
+    "Pseudocode to Code": [
+      "file_name = input()",
+      "with open(file_name, 'r') as file:",
+      "    output = []",
+      "    for line in file:",
+      "        output.append(line)",
+      "    print(output)"
+    ]
+  },
+  {
+    "User ID": "016",
+    "Pseudocode to Code": [
+      "with open('input.txt', 'r') as f:",
+      "    data = f.read().split()",
+      "",
+      "numbers = [int(n.replace(',', '')) for n in data]",
+      "squared_values = [str(n**2) for n in numbers]",
+      "",
+      "with open('output.txt', 'w') as f:",
+      "    f.write(','.join(squared_values[0:4]) + '\\n')",
+      "    f.write(','.join(squared_values[4:8]) + '\\n')",
+      "    f.write(','.join(squared_values[8:12]) + '\\n')",
+      "",
+      "with open('output.txt', 'r') as f:",
+      "    print(f.read())"
+    ]
+  },
+  {
+    "User ID": "020",
+    "Pseudocode to Code": [
+      "input_file = open('input.txt', 'r')",
+      "output_file = open('output.txt', 'w')",
+      "",
+      "for line in input_file:",
+      "    values = line.strip().split(',')",
+      "    squared_values = [str(int(val)**2) for val in values]",
+      "    ",
+      "    result = ','.join(squared_values)",
+      "    ",
+      "    print(result)",
+      "    output_file.write(result + '\\n')",
+      "",
+      "input_file.close()",
+      "output_file.close()"
+    ]
+  }
+]

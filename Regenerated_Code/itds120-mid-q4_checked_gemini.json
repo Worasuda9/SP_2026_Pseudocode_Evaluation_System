@@ -1,0 +1,97 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode to Code": [
+      "words = []",
+      "hip = 0",
+      "while True:",
+      "    word = input()",
+      "    if word == \"Noe\":",
+      "        break",
+      "    if word == \"Hi\":",
+      "        hip = len(words)",
+      "    words.append(word)",
+      "",
+      "for i in range(len(words)):",
+      "    if i > hip:",
+      "        print(words[i])",
+      "",
+      "for i in range(len(words)):",
+      "    if i < hip:",
+      "        print(words[i])"
+    ]
+  },
+  {
+    "User ID": "011",
+    "Pseudocode to Code": [
+      "words = []",
+      "while True:",
+      "    word = input()",
+      "    if word == \"Noe\":",
+      "        break",
+      "    words.append(word)",
+      "",
+      "m = []",
+      "for i in range(len(words)):",
+      "    if words[i] == \"Hi\":",
+      "        after = words[i+1:]",
+      "        before = words[:i]",
+      "        m = after + before",
+      "",
+      "print(\" \".join(m))"
+    ]
+  },
+  {
+    "User ID": "043",
+    "Pseudocode to Code": [
+      "collection = []",
+      "while True:",
+      "    v = input()",
+      "    if v == \"Noe\":",
+      "        break",
+      "    collection.append(v)",
+      "    if v == \"Hi\":",
+      "        collection.remove(\"Hi\")",
+      "collection.sort()",
+      "print(*(collection))"
+    ]
+  },
+  {
+    "User ID": "079",
+    "Pseudocode to Code": [
+      "response = input()",
+      "while response != \"Noe\":",
+      "    response = input()",
+      "print(\"Everything that has a beginning has an end\")"
+    ]
+  },
+  {
+    "User ID": "084",
+    "Pseudocode to Code": [
+      "while True:",
+      "    line = input()",
+      "    if line == \"Noe\":",
+      "        break",
+      "    if line == \"no\":",
+      "        print(\"There is no spoon\")",
+      "    if line == \"a\":",
+      "        print(\"Everything that has a beginning has an end\")"
+    ]
+  },
+  {
+    "User ID": "105",
+    "Pseudocode to Code": [
+      "l = []",
+      "while True:",
+      "    text = input()",
+      "    if text == \"Noe\":",
+      "        break",
+      "    if text == \"Hi\":",
+      "        continue",
+      "    l.append(text)",
+      "    l.sort()",
+      "for item in l:",
+      "    print(item, end=\" \")"
+    ]
+  }
+]

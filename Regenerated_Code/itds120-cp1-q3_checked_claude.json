@@ -1,0 +1,137 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode to Code": [
+      "temperature = float(input())",
+      "humidity = float(input())",
+      "wind = float(input())",
+      "",
+      "index = temperature + humidity/10 - wind/5",
+      "",
+      "index = round(index, 1)",
+      "",
+      "print(index)",
+      "",
+      "if index < 20:",
+      "    print(\"COLD\")",
+      "elif index >= 20 and index < 25:",
+      "    print(\"COOL\")",
+      "elif index >= 25 and index < 30:",
+      "    print(\"WARM\")",
+      "elif index >= 30 and index < 35:",
+      "    print(\"HOT\")",
+      "elif index >= 35:",
+      "    print(\"EXTREME HEAT\")"
+    ]
+  },
+  {
+    "User ID": "018",
+    "Pseudocode to Code": [
+      "t = float(input())",
+      "h = float(input())",
+      "w = float(input())",
+      "",
+      "i = t + h/10 - w/5",
+      "",
+      "print(round(i, 1))",
+      "",
+      "if i < 20:",
+      "    print(\"COLD\")",
+      "elif i < 25:",
+      "    print(\"COOL\")",
+      "elif i < 30:",
+      "    print(\"WARM\")",
+      "elif i < 35:",
+      "    print(\"HOT\")",
+      "else:",
+      "    print(\"EXTREME HEAT\")"
+    ]
+  },
+  {
+    "User ID": "054",
+    "Pseudocode to Code": [
+      "temperature = float(input())",
+      "humidity = float(input())",
+      "wind = float(input())",
+      "",
+      "index = (temperature + humidity) / 10 - wind / 5",
+      "",
+      "if index < 20:",
+      "    result = \"COLD\"",
+      "elif index < 25:",
+      "    result = \"COOL\"",
+      "elif index < 30:",
+      "    result = \"WARM\"",
+      "elif index < 35:",
+      "    result = \"HOT\"",
+      "else:",
+      "    result = \"EXTREME HEAT\"",
+      "",
+      "print(result)"
+    ]
+  },
+  {
+    "User ID": "083",
+    "Pseudocode to Code": [
+      "t = float(input(\"Enter temperature: \"))",
+      "h = float(input(\"Enter height: \"))",
+      "w = float(input(\"Enter wind value: \"))",
+      "",
+      "index = t + (h % 10) - (w % 5)",
+      "",
+      "if index < 20:",
+      "    print(f\"{index:.1f} COLD\")",
+      "elif index >= 20 and index < 25:",
+      "    print(f\"{index:.1f} COOL\")",
+      "elif index >= 25 and index < 30:",
+      "    print(f\"{index:.1f} WARM\")",
+      "elif index >= 30 and index < 35:",
+      "    print(f\"{index:.1f} HOT\")",
+      "elif index >= 35:",
+      "    print(f\"{index:.1f} EXTREME HEAT\")"
+    ]
+  },
+  {
+    "User ID": "085",
+    "Pseudocode to Code": [
+      "temperature = float(input())",
+      "humidity = float(input())",
+      "wind_speed = float(input())",
+      "",
+      "index = temperature + humidity / 10 - wind_speed / 5",
+      "",
+      "if index < 20:",
+      "    print(f\"{index:.1f} COLD\")",
+      "elif index < 25:",
+      "    print(f\"{index} COOL\")",
+      "elif index < 30:",
+      "    print(f\"{round(index)} WARM\")",
+      "elif index < 35:",
+      "    print(f\"{round(index)} HOT\")",
+      "else:",
+      "    print(f\"{round(index)} EXTREME HEAT\")"
+    ]
+  },
+  {
+    "User ID": "100",
+    "Pseudocode to Code": [
+      "t = float(input())",
+      "h = float(input())",
+      "w = float(input())",
+      "",
+      "index = round(t + h/10 - w/5, 1)",
+      "print(index)",
+      "",
+      "if index < 20:",
+      "    print(\"COLD\")",
+      "elif index < 25:",
+      "    print(\"COOL\")",
+      "elif index < 30:",
+      "    print(\"WARM\")",
+      "elif index < 35:",
+      "    print(\"HOT\")",
+      "else:",
+      "    print(\"EXTREME HEAT\")"
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode to Code": [
+      "h = int(input())",
+      "",
+      "if (h % 4 == 0 and h % 100 != 0) or (h % 400 == 0):",
+      "    print(\"LEAP YEAR\")",
+      "else:",
+      "    print(\"NOT LEAP YEAR\")",
+      "",
+      "if h % 10 == 0:",
+      "    print(\"NEW DECADE\")"
+    ]
+  },
+  {
+    "User ID": "009",
+    "Pseudocode to Code": [
+      "year = int(input(\"Get the year: \"))",
+      "",
+      "if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):",
+      "    print(\"LEAP YEAR\")",
+      "else:",
+      "    print(\"NOT LEAP YEAR\")",
+      "",
+      "if year % 10 == 0:",
+      "    print(\"NEW DECADE\")"
+    ]
+  },
+  {
+    "User ID": "012",
+    "Pseudocode to Code": [
+      "y = int(input())",
+      "",
+      "if (y % 4 == 0 and y % 100 != 0) or (y % 400 == 0):",
+      "    print(\"LEAP YEAR\")",
+      "    print(\"NEW DECADE\")",
+      "elif y // 100 == 0:",
+      "    print(\"NEW DECADE\")",
+      "else:",
+      "    print(\"NOT LEAP YEAR\")",
+      "    print(\"NEW DECADE\")"
+    ]
+  },
+  {
+    "User ID": "056",
+    "Pseudocode to Code": [
+      "year = int(input())",
+      "",
+      "if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):",
+      "    print(\"LEAP YEAR\")",
+      "",
+      "if year % 10 == 0:",
+      "    print(\"NEW DECADE\")"
+    ]
+  },
+  {
+    "User ID": "083",
+    "Pseudocode to Code": [
+      "year = int(input())",
+      "",
+      "condition_1 = year % 4 == 0 and year % 100 != 0",
+      "if condition_1:",
+      "    print(\"LEAP YEAR\")",
+      "",
+      "condition_2 = not condition_1 and year % 400 == 0",
+      "if condition_2:",
+      "    print(\"LEAP YEAR\")",
+      "",
+      "condition_3 = not condition_1 and not condition_2",
+      "if condition_3:",
+      "    print(\"NOT LEAP YEAR\")"
+    ]
+  },
+  {
+    "User ID": "085",
+    "Pseudocode to Code": [
+      "year = int(input())",
+      "",
+      "if year % 4 == 0 or year % 400 == 0:",
+      "    print(\"LEAP YEAR\")",
+      "elif year % 100 != 0:",
+      "    print(\"NOT LEAP YEAR\")",
+      "",
+      "if year % 10 == 0:",
+      "    print(\"NEW DECADE\")"
+    ]
+  }
+]

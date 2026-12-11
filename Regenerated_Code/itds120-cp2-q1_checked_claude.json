@@ -1,0 +1,114 @@
+[
+  {
+    "User ID": "002",
+    "Pseudocode to Code": [
+      "count = 0",
+      "while True:",
+      "    line = input()",
+      "    if line == \"F\":",
+      "        break",
+      "    if line == \"code\" or line == \"CODE\" or line == \"Code\":",
+      "        count += 1",
+      "",
+      "if count >= 1:",
+      "    print(\"The \" + str(count) + \"% is Zion.\")",
+      "else:",
+      "    print(\"Wake up, Neo... The Matrix has you.\")"
+    ]
+  },
+  {
+    "User ID": "008",
+    "Pseudocode to Code": [
+      "a = []",
+      "x = []",
+      "count = 0",
+      "",
+      "while True:",
+      "    value = input()",
+      "    if value == \"F\":",
+      "        break",
+      "    a.append(value)",
+      "    if value in [\"code\", \"Code\", \"CODE\"]:",
+      "        count += 1",
+      "        x.append(value)",
+      "",
+      "if len(x) == 0:",
+      "    print(\"the Matrix message\")",
+      "else:",
+      "    print(f\"{len(x)}% is Zion\")"
+    ]
+  },
+  {
+    "User ID": "012",
+    "Pseudocode to Code": [
+      "count = 0",
+      "while True:",
+      "    user_input = input()",
+      "    if user_input == \"F\":",
+      "        break",
+      "    if user_input == \"code\" or user_input == \"CODE\" or user_input == \"Code\":",
+      "        count += 1",
+      "        print(f\"The {count}% is Zion\")",
+      "    else:",
+      "        print(\"Wake up, Neo... The Matrix has you\")"
+    ]
+  },
+  {
+    "User ID": "044",
+    "Pseudocode to Code": [
+      "count = 0",
+      "accepted_values = [\"code\", \"CODE\", \"Code\"]",
+      "value = input()",
+      "",
+      "if value != \"F\":",
+      "    A = [value]",
+      "    next_value = input()",
+      "    A.append(next_value)",
+      "    ",
+      "    for value in A:",
+      "        if value not in accepted_values:",
+      "            print(\"Wake up, Neo... The Matrix has you.\")",
+      "            break",
+      "        ",
+      "        if value in A:",
+      "            count += 1",
+      "            percentage = (count / len(A)) * 100",
+      "            print(f\"Zion: {percentage}%\")"
+    ]
+  },
+   {
+    "User ID": "045",
+    "Pseudocode to Code": [
+      "count = 0",
+      "while True:",
+      "    word = input(\"Enter a word (or F to exit): \")",
+      "    if word == \"F\":",
+      "        break",
+      "    ",
+      "    if word.lower() in [\"neo\", \"trinity\", \"morpheus\", \"agent smith\", \"zion\"]:",
+      "        print(f\"Welcome to Zion! You are {count}% awakened.\")",
+      "        count += 1",
+      "    else:",
+      "        print(\"Wake up, Neo... The Matrix has you...\")",
+      "        break"
+    ]
+  },
+  {
+    "User ID": "099",
+    "Pseudocode to Code": [
+      "text = input()",
+      "",
+      "if text == \"F\":",
+      "    exit()",
+      "",
+      "p = 0",
+      "if text == \"code\" or text == \"CODE\" or text == \"Code\":",
+      "    p = 1",
+      "",
+      "if p == 0:",
+      "    print(\"Wake up, Neo... The Matrix has you.\")",
+      "else:",
+      "    print(\"The p% is Zion.\")"
+    ]
+  }
+]

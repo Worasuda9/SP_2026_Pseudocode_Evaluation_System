@@ -1,0 +1,69 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode to Code": [
+      "m = int(input())",
+      "n = 77",
+      "k = 13",
+      "remainder = pow(m, k, n)",
+      "print(remainder)"
+    ]
+  },
+  {
+    "User ID": "033",
+    "Pseudocode to Code": [
+      "m = int(input())",
+      "result = (m ** 13) % 77",
+      "print(result)"
+    ]
+  },
+  {
+    "User ID": "048",
+    "Pseudocode to Code": [
+      "m = int(input())",
+      "c = m % 5",
+      "if c == 1:",
+      "    print(1)",
+      "elif c == 2:",
+      "    print(30)",
+      "elif c == 3:",
+      "    print(38)",
+      "elif c == 4:",
+      "    print(53)",
+      "else:",
+      "    print(26)"
+    ]
+  },
+  {
+    "User ID": "071",
+    "Pseudocode to Code": [
+      "n = 77",
+      "k = 13",
+      "m = int(input())",
+      "c = pow(m, k, n)",
+      "print(c)"
+    ]
+  },
+  {
+    "User ID": "072",
+    "Pseudocode to Code": [
+      "m = int(input())",
+      "n = 77",
+      "k = 13",
+      "c = pow(m, k, n)",
+      "print(c)"
+    ]
+  },
+  {
+    "User ID": "085",
+    "Pseudocode to Code": [
+      "m = int(input())",
+      "remainder = (m * 13) % 77",
+      "if m >= 0 and m < 77:",
+      "    result = m",
+      "else:",
+      "    result = 0",
+      "print(1)"
+    ]
+  }
+]

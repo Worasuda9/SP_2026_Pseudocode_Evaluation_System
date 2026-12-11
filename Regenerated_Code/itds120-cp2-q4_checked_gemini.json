@@ -1,0 +1,106 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode to Code": [
+      "values = []",
+      "while True:",
+      "    value = int(input())",
+      "    if value == -1:",
+      "        break",
+      "    values.append(value)",
+      "values.sort(reverse=True)",
+      "print(str(values[2]) + \"-\")",
+      "print(str(values[1]) + \"-\")",
+      "print(str(values[0]) + \"-\")"
+    ]
+  },
+  {
+    "User ID": "002",
+    "Pseudocode to Code": [
+      "numbers = []",
+      "while True:",
+      "    num = float(input())",
+      "    if num == -1:",
+      "        break",
+      "    numbers.append(num)",
+      "",
+      "numbers.sort(reverse=True)",
+      "",
+      "print(\"-\" + str(numbers[2]))",
+      "print(\"-\" + str(numbers[1]))",
+      "print(\"-\" + str(numbers[0]))"
+    ]
+  },
+  {
+    "User ID": "008",
+    "Pseudocode to Code": [
+      "numbers = []",
+      "while True:",
+      "    n = float(input())",
+      "    if n == -1:",
+      "        break",
+      "    numbers.append(n)",
+      "",
+      "numbers.sort(reverse=True)",
+      "",
+      "print(-numbers[2])",
+      "print(numbers[1])",
+      "print(numbers[0])"
+    ]
+  },
+  {
+    "User ID": "012",
+    "Pseudocode to Code": [
+      "teams = []",
+      "while True:",
+      "    name = input()",
+      "    if name == \"-1\":",
+      "        break",
+      "    teams.append(name)",
+      "",
+      "teams.sort(reverse=True)",
+      "",
+      "print(f\"{teams[2]}-{teams[1]}-{teams[0]}\")"
+    ]
+  },
+  {
+    "User ID": "032",
+    "Pseudocode to Code": [
+      "numbers = []",
+      "number = int(input(\"Enter a number: \"))",
+      "while number != -1:",
+      "    numbers.append(number)",
+      "    numbers.sort()",
+      "    number = int(input(\"Enter a number: \"))",
+      "if number == -1:",
+      "    print(numbers[3])",
+      "    print(numbers[4])",
+      "    print(numbers[5])"
+    ]
+  },
+  {
+    "User ID": "072",
+    "Pseudocode to Code": [
+      "collection = []",
+      "while True:",
+      "    value = int(input())",
+      "    if value == -1:",
+      "        break",
+      "    collection.append(value)",
+      "    collection.sort()",
+      "    ",
+      "    if len(collection) >= 4:",
+      "        seen = []",
+      "        for i in range(3, len(collection)):",
+      "            val = collection[i]",
+      "            if val not in seen:",
+      "                found = False",
+      "                for j in range(i + 1, len(collection)):",
+      "                    if collection[j] == val:",
+      "                        found = True",
+      "                        break",
+      "                seen.append(val)",
+      "                print(str(val) + \"-\")"
+    ]
+  }
+]

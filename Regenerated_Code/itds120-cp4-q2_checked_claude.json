@@ -1,0 +1,137 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode to Code": [
+      "# Read rows from the input file",
+      "with open('input.txt', 'r') as input_file:",
+      "    rows = input_file.readlines()",
+      "",
+      "# Remove commas and turn each row into numbers",
+      "rows_as_numbers = []",
+      "for row in rows:",
+      "    row = row.strip()",
+      "    numbers = row.split(',')",
+      "    numbers = [int(num) for num in numbers]",
+      "    rows_as_numbers.append(numbers)",
+      "",
+      "# Square every number in each row",
+      "squared_rows = []",
+      "for row in rows_as_numbers:",
+      "    squared_row = [num ** 2 for num in row]",
+      "    squared_rows.append(squared_row)",
+      "",
+      "# Write each squared row to the output file with commas between values",
+      "with open('output.txt', 'w') as output_file:",
+      "    for row in squared_rows:",
+      "        row_str = ','.join(str(num) for num in row)",
+      "        output_file.write(row_str + '\\n')",
+      "",
+      "# Read the output file",
+      "with open('output.txt', 'r') as output_file:",
+      "    output_contents = output_file.read()",
+      "",
+      "# Display the contents of the output file",
+      "print(output_contents)"
+    ]
+  },
+  {
+    "User ID": "008",
+    "Pseudocode to Code": [
+      "with open('input.txt', 'r') as input_file:",
+      "    lines = input_file.readlines()",
+      "",
+      "squared_list = []",
+      "for line in lines:",
+      "    number = int(line)",
+      "    squared = number ** 2",
+      "    squared_list.append(squared)",
+      "",
+      "output_file = open('output.txt', 'w')",
+      "for value in squared_list:",
+      "    output_file.write(str(value) + '\\n')",
+      "output_file.close()"
+    ]
+  },
+  {
+    "User ID": "013",
+    "Pseudocode to Code": [
+      "import os",
+      "",
+      "# Step 1: input file lines",
+      "input_filename = input(\"Enter input filename: \")",
+      "with open(input_filename, 'r') as f:",
+      "    lines = f.readlines()",
+      "",
+      "# Step 2: turn each line into a group of numbers",
+      "groups = []",
+      "for line in lines:",
+      "    numbers = list(map(int, line.strip().split()))",
+      "    groups.append(numbers)",
+      "",
+      "# Step 3: for every number, calculate its square and write the numbers on separate lines with commas",
+      "output_filename = \"output.txt\"",
+      "with open(output_filename, 'w') as f:",
+      "    for group in groups:",
+      "        squares = [str(num ** 2) for num in group]",
+      "        f.write(','.join(squares) + '\\n')",
+      "",
+      "# Step 4: open the output file and display the result",
+      "with open(output_filename, 'r') as f:",
+      "    result = f.read()",
+      "    print(result)"
+    ]
+  },
+  {
+    "User ID": "014",
+    "Pseudocode to Code": [
+      "filename = input(\"Enter the file name: \")",
+      "output = []",
+      "with open(filename, 'r') as file:",
+      "    for line in file:",
+      "        output.append(line)",
+      "print(output)"
+    ]
+  },
+  {
+    "User ID": "016",
+    "Pseudocode to Code": [
+      "with open('input.txt', 'r') as f:",
+      "    content = f.read()",
+      "",
+      "numbers_str = content.replace(',', '')",
+      "numbers = [int(x) for x in numbers_str.split()]",
+      "",
+      "squared = [str(x * x) for x in numbers]",
+      "",
+      "row1 = ','.join(squared[0:4])",
+      "row2 = ','.join(squared[4:8])",
+      "row3 = ','.join(squared[8:12])",
+      "",
+      "with open('output.txt', 'w') as f:",
+      "    f.write(row1 + '\\n')",
+      "    f.write(row2 + '\\n')",
+      "    f.write(row3 + '\\n')",
+      "",
+      "with open('output.txt', 'r') as f:",
+      "    contents = f.read()",
+      "    print(contents)"
+    ]
+  },
+   {
+    "User ID": "020",
+    "Pseudocode to Code": [
+      "input_file = open('input.txt', 'r')",
+      "output_file = open('output.txt', 'w')",
+      "",
+      "for line in input_file:",
+      "    values = line.strip().split(',')",
+      "    squared_values = [str(int(value) ** 2) for value in values]",
+      "    result = ','.join(squared_values)",
+      "    print(result)",
+      "    output_file.write(result + '\\n')",
+      "",
+      "input_file.close()",
+      "output_file.close()"
+    ]
+  }
+]

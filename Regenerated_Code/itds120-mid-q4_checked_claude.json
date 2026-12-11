@@ -1,0 +1,103 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode to Code": [
+      "words = []",
+      "hip = 0",
+      "",
+      "while True:",
+      "    user_input = input()",
+      "    if user_input == \"Noe\":",
+      "        break",
+      "    if user_input == \"Hi\":",
+      "        hip = len(words)",
+      "    words.append(user_input)",
+      "",
+      "for i in range(hip + 1, len(words)):",
+      "    print(words[i])",
+      "",
+      "for i in range(0, hip):",
+      "    print(words[i])"
+    ]
+  },
+  {
+    "User ID": "011",
+    "Pseudocode to Code": [
+      "words = []",
+      "while True:",
+      "    word = input()",
+      "    if word == \"Noe\":",
+      "        break",
+      "    words.append(word)",
+      "",
+      "m = []",
+      "hi_indices = [i for i, word in enumerate(words) if word == \"Hi\"]",
+      "",
+      "if hi_indices:",
+      "    for hi_index in hi_indices:",
+      "        m = words[hi_index + 1:] + words[:hi_index]",
+      "",
+      "print(\" \".join(m))"
+    ]
+  },
+  {
+    "User ID": "043",
+    "Pseudocode to Code": [
+      "collection = []",
+      "",
+      "while True:",
+      "    v = input()",
+      "    ",
+      "    if v == \"Noe\":",
+      "        break",
+      "    ",
+      "    collection.append(v)",
+      "    ",
+      "    if v == \"Hi\":",
+      "        collection.remove(v)",
+      "",
+      "collection.sort()",
+      "",
+      "print(\" \".join(collection))"
+    ]
+  },
+  {
+    "User ID": "079",
+    "Pseudocode to Code": [
+      "response = input()",
+      "while response != \"Noe\":",
+      "    response = input()",
+      "print(\"Everything that has a beginning has an end\")"
+    ]
+  },
+  {
+    "User ID": "084",
+    "Pseudocode to Code": [
+      "line = \"\"",
+      "while True:",
+      "    line = input()",
+      "    if line == \"no\":",
+      "        print(\"There is no spoon\")",
+      "        break",
+      "    elif line == \"a\":",
+      "        print(\"Everything that has a beginning has an end\")",
+      "        break"
+    ]
+  },
+  {
+    "User ID": "105",
+    "Pseudocode to Code": [
+      "l = []",
+      "while True:",
+      "    text = input()",
+      "    if text == \"Noe\":",
+      "        break",
+      "    if text == \"Hi\":",
+      "        continue",
+      "    l.append(text)",
+      "    l.sort()",
+      "",
+      "print(\" \".join(l))"
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "User ID": "003",
+    "Pseudocode to Code": [
+      "sentence = input()",
+      "pieces = sentence.split(\" \")",
+      "result = []",
+      "",
+      "for piece in pieces:",
+      "    if piece and piece[0].isupper():",
+      "        word = piece[:-1] if piece.endswith(\".\") else piece",
+      "        if word[1:].islower() or len(word) == 1:",
+      "            if piece.isalpha() or piece.endswith(\".\"):",
+      "                result.append(piece)",
+      "",
+      "print(result)"
+    ]
+  },
+  {
+    "User ID": "009",
+    "Pseudocode to Code": [
+      "words = input().split()",
+      "result = []",
+      "",
+      "for word in words:",
+      "    if word and (word[0].isupper() or word[0].islower() or word.isalpha()):",
+      "        result.append(word)",
+      "        if word[1:] != word[1:].lower():",
+      "            pass",
+      "",
+      "print(result)"
+    ]
+  },
+  {
+    "User ID": "011",
+    "Pseudocode to Code": [
+      "text = input()",
+      "words = text.split()",
+      "",
+      "collected_words = []",
+      "result = []",
+      "",
+      "for word in words:",
+      "    if not any(character.isupper() for character in word[1:]):",
+      "        collected_words.append(word)",
+      "",
+      "    if not word.isupper():",
+      "        if not word.endswith(\"!\"):",
+      "            result.append(word)",
+      "",
+      "print(result)"
+    ]
+  },
+  {
+    "User ID": "014",
+    "Pseudocode to Code": [
+      "sentence = input()",
+      "words = sentence.split(\" \")",
+      "collected_words = []",
+      "",
+      "for word in words:",
+      "    if word and word.isalpha() and word[0].isupper() and all(letter.islower() for letter in word[1:]):",
+      "        collected_words.append(word)",
+      "",
+      "print(collected_words)"
+    ]
+  },
+  {
+    "User ID": "034",
+    "Pseudocode to Code": [
+      "words = input().split()",
+      "kept_words = []",
+      "",
+      "for word in words:",
+      "    if (",
+      "        word",
+      "        and word[0].isupper()",
+      "        and word[-1] not in {\"?\", \"!\", \"O\", \"1\"}",
+      "        and (len(word) < 2 or word[-2] != \"1\")",
+      "    ):",
+      "        kept_words.append(word)",
+      "",
+      "print(*kept_words)"
+    ]
+  },
+  {
+    "User ID": "093",
+    "Pseudocode to Code": [
+      "pieces = input().split()",
+      "",
+      "dotted_collection = [",
+      "    piece",
+      "    for piece in pieces",
+      "    if \".\" in piece",
+      "    and piece.endswith(\".\")",
+      "    and piece[1:-2].islower()",
+      "]",
+      "",
+      "second_collection = [",
+      "    piece",
+      "    for piece in pieces",
+      "    if piece.isalpha()",
+      "    and piece[0].isupper()",
+      "    and piece[1:].islower()",
+      "    and piece[-1].islower()",
+      "]",
+      "",
+      "print(second_collection)",
+      "",
+      "second_collection.extend(dotted_collection)"
+    ]
+  }
+]

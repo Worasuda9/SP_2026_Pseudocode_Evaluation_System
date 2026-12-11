@@ -1,0 +1,142 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode to Code": [
+      "num_rooms = int(input())",
+      "rooms = []",
+      "for i in range(num_rooms):",
+      "    name = input()",
+      "    temp_f = float(input())",
+      "    rooms.append({\"name\": name, \"temp_f\": temp_f})",
+      "",
+      "print(rooms)",
+      "",
+      "filtered_rooms = []",
+      "for room in rooms:",
+      "    temp_c = (room[\"temp_f\"] - 32) * 5 / 9",
+      "    if temp_c > 30:",
+      "        filtered_rooms.append(f\"{room['name']} has temperature\")",
+      "",
+      "print(filtered_rooms)"
+    ]
+  },
+  {
+    "User ID": "013",
+    "Pseudocode to Code": [
+      "n = int(input())",
+      "rooms = []",
+      "for i in range(n):",
+      "    name = input()",
+      "    temp_f = float(input())",
+      "    rooms.append((name, temp_f))",
+      "",
+      "filtered_messages = []",
+      "for name, temp_f in rooms:",
+      "    temp_c = (temp_f - 32) * 5 / 9",
+      "    if temp_c > 30:",
+      "        message = f\"room {name} has temperature {temp_f} fahrenheit\"",
+      "        filtered_messages.append(message)",
+      "",
+      "print(rooms)",
+      "print(filtered_messages)"
+    ]
+  },
+  {
+    "User ID": "024",
+    "Pseudocode to Code": [
+      "num_rooms = int(input(\"Enter the number of rooms: \"))",
+      "rooms = []",
+      "",
+      "for i in range(num_rooms):",
+      "    name = input(\"Enter room name: \")",
+      "    temp_f = float(input(\"Enter temperature in Fahrenheit: \"))",
+      "    rooms.append({\"name\": name, \"temp_f\": temp_f})",
+      "",
+      "hot_rooms = []",
+      "for room in rooms:",
+      "    temp_c = (room[\"temp_f\"] - 32) * 5 / 9",
+      "    if temp_c >= 30:",
+      "        hot_rooms.append(room)",
+      "",
+      "print(\"\\nComplete room list:\")",
+      "for room in rooms:",
+      "    print(f\"Room: {room['name']}, Temperature: {room['temp_f']}°F\")",
+      "",
+      "print(\"\\nHot rooms:\")",
+      "for room in hot_rooms:",
+      "    print(f\"Room {room['name']} is hot at {room['temp_f']}°F\")"
+    ]
+  },
+  {
+    "User ID": "028",
+    "Pseudocode to Code": [
+      "room_list = []",
+      "while True:",
+      "    try:",
+      "        line = input()",
+      "        if not line:",
+      "            break",
+      "        name, temp = line.split()",
+      "        room_list.append({\"name\": name, \"temp\": float(temp)})",
+      "    except EOFError:",
+      "        break",
+      "",
+      "kept_rooms = []",
+      "for room in room_list:",
+      "    if (room[\"temp\"] - 32) * 5 / 9 > 30:",
+      "        kept_rooms.append(room)",
+      "",
+      "result_list = []",
+      "for room in kept_rooms:",
+      "    result_list.append(f\"room {room['name']} has temperature {room['temp']} fahrenheit\")",
+      "",
+      "print(\"Original room list:\", room_list)",
+      "print(\"Resulting list:\", result_list)"
+    ]
+  },
+  {
+    "User ID": "066",
+    "Pseudocode to Code": [
+      "number_of_rooms = int(input())",
+      "rooms = []",
+      "for i in range(number_of_rooms):",
+      "    name = input()",
+      "    temp = float(input())",
+      "    rooms.append({\"name\": name, \"temp\": temp})",
+      "",
+      "results = []",
+      "for room in rooms:",
+      "    celsius = (room[\"temp\"] - 32) * 5 / 9",
+      "    if celsius > 30:",
+      "        results.append(room[\"name\"])",
+      "    print(room[\"name\"], room[\"temp\"])",
+      "",
+      "print(results)"
+    ]
+  },
+  {
+    "User ID": "113",
+    "Pseudocode to Code": [
+      "num_rooms = int(input(\"Enter number of rooms: \"))",
+      "room_names = []",
+      "temperatures_f = []",
+      "",
+      "for i in range(num_rooms):",
+      "    name = input(\"Enter room name: \")",
+      "    temp_f = float(input(\"Enter temperature in Fahrenheit: \"))",
+      "    room_names.append(name)",
+      "    temperatures_f.append(temp_f)",
+      "",
+      "hot_rooms = []",
+      "for i in range(num_rooms):",
+      "    temp_c = (temperatures_f[i] - 32) * 5 / 9",
+      "    if temp_c > 30:",
+      "        message = f\"Room {room_names[i]} is hot: {temperatures_f[i]} Fahrenheit\"",
+      "        hot_rooms.append(message)",
+      "",
+      "print(\"List of hot rooms:\")",
+      "for message in hot_rooms:",
+      "    print(message)"
+    ]
+  }
+]
