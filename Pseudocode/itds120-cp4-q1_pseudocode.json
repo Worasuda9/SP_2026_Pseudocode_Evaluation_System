@@ -1,0 +1,71 @@
+[
+  {
+    "User ID": "003",
+    "Pseudocode": [
+      "take input as a sentence",
+      "split the sentence into pieces separated by spaces",
+      "keep pieces with an uppercase first letter and all remaining letters lowercase",
+      "from those pieces keep only pieces made of letters or ending with a period",
+      "display the resulting pieces"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "009",
+    "Pseudocode": [
+      "1.input one line of text words",
+      "2.for each word, if first character is uppercase or lowercase, or the whole word contains only letters, add word to result list",
+      "3.if the part after the first character is different from the lowercase test, reach a remove operation but do not remove",
+      "4.display the result"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "011",
+    "Pseudocode": [
+      "input text",
+      "split text into words",
+      "for each word",
+      "check condition 1 if word has an uppercase character after the first character",
+      "if condition 1 is false",
+      "add word to collected words",
+      "check condition 2 if word is completely uppercase",
+      "if condition 2 is false",
+      "check condition 3 if the last character is !",
+      "if condition 3 is false",
+      "add word to result",
+      " display result"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "014",
+    "Pseudocode": [
+      "1. input a sentence",
+      "2. separate the sentence into words using spaces",
+      "3. go through each word and keep it if it contains letters, starts with an uppercase letter, and the letters after the first are lowercase",
+      "4. print the collected words"
+    ],
+    "reference_student_id": "student_005"
+  },
+  {
+    "User ID": "034",
+    "Pseudocode": [
+      "separate the input into words",
+      "keep a word if its initial characters have the required case pattern, its ending is not among ?, !, O, or 1, and the preceding character is not 1",
+      "display the words that were kept"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "093",
+    "Pseudocode": [
+      "1.input pieces split by spaces",
+      "2.make a collection of pieces containing a period and ending with a period, with lowercase characters after the first and before the last two characters",
+      "3.make another collection of pieces that are alphabetic, start with an uppercase letter, have lowercase characters after the first, and end with a lowercase letter",
+      "4.display the second collection",
+      "5.add the dotted collection to the end"
+    ],
+    "reference_student_id": "student_003"
+  }
+]

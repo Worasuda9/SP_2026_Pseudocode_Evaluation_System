@@ -1,0 +1,71 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "1.set a list for storing the words",
+      "2.set the position hip at 0",
+      "3.input words until Noe appears",
+      "4.if the input is Hi, set hip to the number of stored words",
+      "5.store the input in the list",
+      "6.display the words after position hip",
+      "7.display the words before position hip",
+      "8.do not display the word at position hip"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "011",
+    "Pseudocode": [
+      "input words until the word Noe appears",
+      "leave out Noe",
+      "search through the collected words for Hi",
+      "when a word is Hi, set m to all words after it followed by all words before it, leaving out Hi",
+      "if there is more than one Hi, replace m each time",
+      "display the words in m on one line with spaces between them"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "043",
+    "Pseudocode": [
+      "1.input a value v",
+      "2.if the value is Noe, stop accepting values",
+      "3.add the value to the collection",
+      "4.if the value is Hi, remove it from the collection",
+      "5.sort the remaining values",
+      "6.display the values in order on one line, separated by spaces"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "079",
+    "Pseudocode": [
+      "1.input response",
+      "2.if response is not Noe, ask for input again",
+      "3.if response is Noe, stop asking",
+      "4.display Everything that has a beginning has an end"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "084",
+    "Pseudocode": [
+      "1. initiate line as string",
+      "2. keep asking for a line of text until input is exactly Noe",
+      "3. if it is no, display There is no spoon",
+      "4. if it is a, display Everything that has a beginning has an end"
+    ],
+    "reference_student_id": "student_006"
+  },
+  {
+    "User ID": "105",
+    "Pseudocode": [
+      "1.make an empty list for accepted inputs l",
+      "2.input text until the input is Noe",
+      "3.if the input is Hi, ignore it",
+      "4.otherwise add the input to the list and sort the list",
+      "5.display each item in the sorted list with spaces"
+    ],
+    "reference_student_id": "student_002"
+  }
+]

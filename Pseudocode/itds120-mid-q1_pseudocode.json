@@ -1,0 +1,108 @@
+[
+  {
+    "User ID": "006",
+    "Pseudocode": [
+      "take input as the distance (km), order value, hour, and weather condition",
+      "if the distance is more than 3 km, set the starting fare to 24 plus 10 for every km over 3",
+      "otherwise, set the starting fare to 8 times the distance",
+      "if the order value is less than 150, add 12 to the fare",
+      "if the weather condition is rain, add 10 to the fare",
+      "otherwise, if the hour is 11, 12, 13, 17, 18, 19, or 20, increase the fare by 10 percent",
+      "add 20 to the fare",
+      "display the final fare"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "008",
+    "Pseudocode": [
+      "set total = 20",
+      "input distance, orderAmount, hour, weather",
+      "check condition 1 if distance <= 3",
+      "if condition 1 is true",
+      "set total = total + ( 8 * distance )",
+      "check condition 2 if distance > 3",
+      "if condition 2 is true",
+      "set total = total + 24 + ( 10 * ( distance - 3 ) )",
+      "check condition 3 if orderAmount < 150",
+      "if condition 3 is true",
+      "set total = total + 12",
+      "check condition 4 if weather = rain",
+      "if condition 4 is true",
+      "set total = total + 10",
+      "check condition 5 if ( hour >= 11 and hour <= 13 ) or ( hour >= 17 and hour <= 20 )",
+      "if condition 5 is true",
+      "set total = total * 1.10",
+      "display total rounded to 2 decimal places"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "010",
+    "Pseudocode": [
+      "take input as the distance (km), order amount, hour, and weather",
+      "set the extra value to be constant at 20",
+      "if distance is 3 km or less",
+      "display distance * 8 + 20",
+      "if distance is more than 3 km",
+      "display 3 * 8 + (distance - 3) * 10 + 20",
+      "if neither distance condition is selected and order is less than 150",
+      "set order to distance + 12",
+      "display distance",
+      "if neither distance condition is selected and weather is rain",
+      "add 10 to order",
+      "display distance",
+      "if neither distance condition is selected and hour is between 11 and 13 or between 17 and 20",
+      "set hour to 10% of the order"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "014",
+    "Pseudocode": [
+      "take input as the distance (km), item value, hour, and weather",
+      "set the charge to 0",
+      "if the distance is from 0 to 3 km, add 20 plus 8 times the distance to the charge",
+      "if the distance is greater than 3 km, add 20 plus the distance charge and an extra 10 to the charge",
+      "if the item value is less than 150, add 12 to the charge",
+      "if the weather is rain, add 10 to the charge",
+      "if the hour is from 11 to 13 or from 17 to 20, increase the charge by 10%",
+      "display round(charge, 2)"
+    ],
+    "reference_student_id": "student_001"
+  },
+  
+  {
+    "User ID": "077",
+    "Pseudocode": [
+      "1.input delivery distance d",
+      "2.input order amount a",
+      "3.input hour h",
+      "4.input weather condition w",
+      "5.set the starting cost at 20 Baht c = 20",
+      "6.if the distance is 3 or less, add distance multiplied by 8 to the cost",
+      "7.if the distance is more than 3, add 24 Baht and charge the remaining distance at 10 Baht each",
+      "8.if the order amount is below 150, add 12 Baht to the cost",
+      "9.if the weather is rain, add 10 Baht to the cost",
+      "10.if the hour is from 11 to 13 or from 17 to 20, multiply the cost by 1.1",
+      "11.round the cost to 2 decimal places",
+      "12.display the result"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "112",
+    "Pseudocode": [
+      "1.input distance order value hour weather",
+      "2.start total at 20 and extra amounts at 0",
+      "3.if distance is 3 km or less, add distance × 8 to total",
+      "4.if distance is more than 3 km, add (distance - 3) × (8 × 3 + 10) to total",
+      "5.if order is below 150, add 12 to total",
+      "6.if weather is rain, add 10 to total",
+      "7.if hour is between 11 and 13 or between 17 and 20, add the current h to total",
+      "8.round the total to 2 decimal places",
+      "9.display the result"
+    ],
+    "reference_student_id": "student_003"
+  }
+]

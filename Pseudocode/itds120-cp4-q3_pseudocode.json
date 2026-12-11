@@ -1,0 +1,76 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "1.input the matrix dimensions d",
+      "2.input integer values for the matrix m",
+      "3.input the cutoff number c",
+      "4.if the matrix value is less than or equal to the cutoff, change it to 0",
+      "5.display the changed matrix",
+      "6.display the sum of each row and each column"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "016",
+    "Pseudocode": [
+      "take input as the number of rows and columns and the values in the 2D integer matrix",
+      "input rows (number of rows)",
+      "input columns (number of columns)",
+      "input matrix (2D integer matrix)",
+      "take input as the cutoff value num",
+      "input num",
+      "for each row and column in the matrix, if the matrix value is less than or equal to num, change the value to 0",
+      "display the changed matrix",
+      "calculate and display the sum of each row",
+      "calculate and display the sum of each column"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "019",
+    "Pseudocode": [
+      "1.input number of rows and columns",
+      "2.build the matrix",
+      "3.input num",
+      "4.for every value in the matrix, replace it with 0 if it is less than or equal to num",
+      "5.display the changed matrix",
+      "6.calculate and display the sum of each row",
+      "7.calculate and display the sum of each column"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "025",
+    "Pseudocode": [
+      "1.input the number of rows and columns",
+      "2.input the values for each row to form a 2D numeric array",
+      "3.receive the value num",
+      "4.find the sum of each row and each column",
+      "5.display the array, row sums and column sums"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "060",
+    "Pseudocode": [
+      "1.input number of rows and columns and fill 2D matrix with integer values",
+      "2.display complete matrix",
+      "3.input number chosen by the user",
+      "4.find and display matrix values greater than the number",
+      "5.add the values in each column and display the column totals"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "073",
+    "Pseudocode": [
+      "1.input rows columns and matrix values",
+      "2.input the number to compare against",
+      "3.make another matrix with the same size, keep values equal to or greater than the number, and put 0 in the other positions",
+      "4.display the resulting matrix",
+      "5.display the sum of each row and the sum of each column"
+    ],
+    "reference_student_id": "student_003"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "User ID": "010",
+    "Pseudocode": [
+      "take input as the coordinates of 3 points",
+      "set point 1 as the starting point",
+      "calculate a and b as the vector from point 1 to point 2",
+      "calculate c and d as the vector from point 1 to point 3",
+      "calculate v3 as a*c + b*d",
+      "calculate v4 as a^2 + b^2",
+      "calculate v5 as c^2 + d^2",
+      "calculate cos as v3 divided by v4 times v5 using floor division",
+      "set cos to be rounded to 2 decimal places",
+      "if cos is greater than 0, display ACUTE",
+      "if cos is equal to 0, display RIGHT",
+      "if cos is less than 0, display OBTUSE"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "014",
+    "Pseudocode": [
+      "1.input coordinates of three points A, B, and C",
+      "2.find the two vectors starting at the first point",
+      "3.calculate the dot product and the two squared lengths",
+      "4.calculate cos = dot product / (first squared length × second squared length), rounded to 1 decimal",
+      "5.display cos",
+      "6.if cos is positive, display ACUTE",
+      "7.if cos equals zero, display RIGHT",
+      "8.if cos is negative, display OBTUSE"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "024",
+    "Pseudocode": [
+      "input coordinates of 3 points",
+      "set vector 1 = point 2 - point 1",
+      "set vector 2 = point 3 - point 1",
+      "set dotProduct = vector 1 * vector 2",
+      "set length 1 = length of vector 1",
+      "set length 2 = length of vector 2",
+      "check condition 1 if length 1 < 0",
+      "if condition 1 is true",
+      "set length 1 = length 1 * -1",
+      "check condition 2 if length 2 < 0",
+      "if condition 2 is true",
+      "set length 2 = length 2 * -1",
+      "set cosine = dotProduct / ( length 1 * length 2 )",
+      "set cosine = round cosine to 2 decimal places",
+      "display cosine",
+      "check condition 3 if cosine > 0",
+      "if condition 3 is true",
+      "display ACUTE",
+      "check condition 4 if cosine = 0",
+      "if condition 4 is true",
+      "display RIGHT",
+      "check condition 5 if cosine < 0",
+      "if condition 5 is true",
+      "display OBTUSE"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "050",
+    "Pseudocode": [
+      "1.input x1 y1 x2 y2 x3 y3",
+      "2.find the two vectors from point 1 to point 2 and point 3, then calculate their dot product DP",
+      "3.calculate the two vector lengths squared and multiply them to make L, calculate cos by dividing DP by L, display cos rounded to 2 decimal places",
+      "4.if cos is greater than 0, display ACUTE",
+      "5.if cos equals 0, display RIGHT",
+      "6.if cos is less than 0, display OBTUSE"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "063",
+    "Pseudocode": [
+      "input coordinates of three points",
+      "set horizontalDiff1 = second point horizontal - first point horizontal",
+      "set verticalDiff1 = second point vertical - first point vertical",
+      "set horizontalDiff2 = third point horizontal - first point horizontal",
+      "set verticalDiff2 = third point vertical - first point vertical",
+      "set dot = ( horizontalDiff1 * horizontalDiff2 ) + ( verticalDiff1 * verticalDiff2 )",
+      "set firstLength = ( horizontalDiff1 * horizontalDiff1 ) + ( verticalDiff1 * verticalDiff1 )",
+      "set secondLength = ( horizontalDiff2 * horizontalDiff2 ) + ( verticalDiff2 * verticalDiff2 )",
+      "set cos = dot / firstLength * secondLength",
+      "display horizontalDiff2 rounded to 2 decimals",
+      "check condition 1 if cos > 0",
+      "if condition 1 is true",
+      "display ACUTE",
+      "check condition 2 if cos = 0",
+      "if condition 2 is true",
+      "display RIGHT",
+      "check condition 3 if cos < 0",
+      "if condition 3 is true",
+      "display OBTUSE"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "065",
+    "Pseudocode": [
+      "1. input the first, second, and third points",
+      "2. calculate vectors from the first point to the second and third points",
+      "3. calculate the dot product and both vector lengths",
+      "4. calculate the cosine of the angle",
+      "5. print the cosine rounded to 2 decimal places",
+      "6. if cosine is positive, print ACUTE",
+      "7. if cosine equals 0, print RIGHT",
+      "8. otherwise, print OBTUSE"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

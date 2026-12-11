@@ -1,0 +1,93 @@
+[
+  {
+    "User ID": "003",
+    "Pseudocode": [
+      "create a zero-filled array larger by pad_size",
+      "assume the original values are copied into the left side of the array",
+      "input n1 (integer NumPy array)",
+      "input n2 (integer NumPy array)",
+      "compare the lengths of n1 and n2",
+      "if n1 is longer than n2, repeatedly add zero to n1",
+      "otherwise, if n2 is shorter than n1, repeatedly add zero to n2",
+      "set output_size to length of n1 - length of n2 + 1",
+      "create out with output_size",
+      "access the result array"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "1.input integer values from the first line arr1",
+      "2.input integer values from the second line arr2",
+      "3.if arr1 is shorter than arr2, add zeros to the end of arr1 until they have the same length",
+      "4.create the result out",
+      "5.for every possible position, multiply the matching values and add them together",
+      "6.store the sum in out",
+      "7.display all values in out as integers separated by spaces"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "020",
+    "Pseudocode": [
+      "input first array",
+      "input second array",
+      "check whether the first array is shorter in the relevant sense",
+      "if this is the case",
+      "extend the first array on the right with zeros until the sizes correspond",
+      "initialize an output array",
+      "for each applicable position",
+      "check whether the array lengths now match",
+      "if they do",
+      "set the output at that position using the complete dot-product operation",
+      "otherwise",
+      "combine the multiplied values that overlap",
+      "set the output at that position to the resulting sum",
+      "display the output values separated by spaces"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "021",
+    "Pseudocode": [
+      "1.input two integer arrays",
+      "2.if the first array is shorter, append 0 until it matches the second array",
+      "3.multiply the second array with each matching section of the first array and add the products",
+      "4.store the results, using the absolute length difference plus 1 for the number of positions",
+      "5.display all results in one line"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "042",
+    "Pseudocode": [
+      "input arr1 and arr2",
+      "check condition 1 if length of arr1 < length of arr2",
+      "if condition 1 is true",
+      "add zeros to the end of arr1 until both lengths are the same",
+      "set output = one position for each possible placement of arr2 in arr1",
+      "check condition 2 if length of arr1 = length of arr2",
+      "if condition 2 is true",
+      "calculate dot product of arr1 and arr2",
+      "put dot product in output",
+      "goto every position in arr1",
+      "add arr1 at the position multiplied by each valid element of arr2",
+      "ignore elements past the length of arr2",
+      "display output"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "073",
+    "Pseudocode": [
+      "1. define a zero-padding helper that creates a larger zero-filled array",
+      "2. input two integer arrays, array1 and array2",
+      "3. if array2 has one value, multiply array1 by that value",
+      "4. if array1 has one value, multiply array2 by that value",
+      "5. store the result as ans and then out",
+      "6. print the values in ans"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

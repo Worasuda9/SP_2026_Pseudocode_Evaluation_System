@@ -1,0 +1,118 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "take input as the number of rows and columns of the board",
+      "input n (number of rows)",
+      "input m (number of columns)",
+      "input board (n rows of m integer values)",
+      "input po (starting row and column)",
+      "find most as the largest value anywhere on the board",
+      "repeat the following steps",
+      "set high to the value at position po",
+      "check the valid neighbor above, below, left, then right",
+      "if a neighbor is higher than high, set high to that neighbor and set po to the neighbor position",
+      "if the value at po is equal to high, stop repeating",
+      "otherwise continue from the new po position",
+      "display the final row, column, and board value",
+      "if the final value equals most, display \"Iced Americano, no sugar\"",
+      "otherwise display \"Hot Latte 300% sweetness\""
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "019",
+    "Pseudocode": [
+      "1.input number of rows and columns r and c",
+      "2.create the area grid and find the overall maximum",
+      "3.set the current maximum as the first area value",
+      "4.check each area value and compare it with the valid neighboring values",
+      "5.if a larger value is found, set it as the current maximum and save its position",
+      "6.if the new maximum is the same as the old one, stop checking and display FK U",
+      "7.if the current maximum is equal to the overall maximum, display the position and Iced Americano, no sugar; otherwise display Hot Latte 300% sweetness"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "037",
+    "Pseudocode": [
+      "1.input n m table values row column",
+      "2.lookup the table value using row and column, but do not use it later",
+      "3.start largest value as the top-left entry and scan the table, if a value is larger, remember its row and column",
+      "4.display the row, column, and largest value, also display Iced Americano, no sugar"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "062",
+    "Pseudocode": [
+      "input rows and columns",
+      "build grid using rows and columns",
+      "add 0 to the end of each row",
+      "add extra row filled with 0",
+      "input starting coordinates",
+      "set x = value at starting coordinates",
+      "check left cell if left cell > x",
+      "if left cell is greater than x",
+      "set x = left cell",
+      "set coordinates = starting coordinates shifted left",
+      "check below cell if below cell > x",
+      "if below cell is greater than x",
+      "set x = below cell",
+      "set coordinates = starting coordinates shifted below",
+      "check right cell if right cell > x",
+      "if right cell is greater than x",
+      "set x = right cell",
+      "set coordinates = starting coordinates shifted right",
+      "check above cell if above cell > x",
+      "if above cell is greater than x",
+      "set x = above cell",
+      "set coordinates = starting coordinates shifted above",
+      "repeat checking left below right above until above cell is not greater than x",
+      "display coordinates and x",
+      "scan original grid area",
+      "set largest = largest value in original grid area",
+      "check condition 1 if x = largest",
+      "if condition 1 is true",
+      "display Iced Americano, no sugar",
+      "check condition 2 if x is not equal to largest",
+      "if condition 2 is true",
+      "display Hot Latte 300% sweetness"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "088",
+    "Pseudocode": [
+      "1. input n, m, starting row, and starting column",
+      "2. create an n by m table of integer values",
+      "3. set max2 to 0",
+      "4. search from the starting position to the bottom and right",
+      "5. if value is bigger, update max2, row, and column",
+      "6. search upward from the starting row and check columns to column 0",
+      "7. update max2, row, and column when value is bigger",
+      "8. print the row and column",
+      "9. print max2",
+      "10. if max2 equals the biggest value, print the iced Americano message",
+      "11. otherwise, print the hot latte message"
+    ],
+    "reference_student_id": "student_005"
+  },
+  {
+    "User ID": "095",
+    "Pseudocode": [
+      "1.input the number of rows n and columns m",
+      "2.input the grid values",
+      "3.input the starting row and column",
+      "4.find the largest value in the grid max",
+      "5.set max2 as the value at the starting position",
+      "6.check the cells above, below, left and right",
+      "7.if a neighboring cell is larger than max2, replace max2 and save its position",
+      "8.repeat until none of the neighboring cells is larger",
+      "9.display the saved position and max2",
+      "10.if max2 is equal to the largest value, display Iced Americano, no sugar",
+      "11.if not, display Hot Latte 300% sweetness"
+    ],
+    "reference_student_id": "student_002"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode": [
+      "take input as the integer m",
+      "set n to 77",
+      "set k to 13",
+      "find m raised to k, then take the remainder when divided by n",
+      "display the remainder"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "033",
+    "Pseudocode": [
+      "1.input an integer m",
+      "2.raise m to the 13th power",
+      "3.find the remainder after dividing by 77",
+      "4.display the remainder"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "048",
+    "Pseudocode": [
+      "take input as m",
+      "find c by applying k to m and using what remains with n",
+      "if c is around 1, display the corresponding value, 1",
+      "if c is around 2, display the corresponding value, 30",
+      "if c is around 3, display the corresponding value, 38",
+      "if c is around 4, display the corresponding value, 53",
+      "otherwise, display the remaining value, 26"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "071",
+    "Pseudocode": [
+      "1.set n = 77 and k = 13",
+      "2.input decimal m",
+      "3.find c by raising m to k and taking the remainder after division by n",
+      "4.display c"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "072",
+    "Pseudocode": [
+      "input m",
+      "set n = 77 and k = 13",
+      "set c = m^k mod n",
+      "display c"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "085",
+    "Pseudocode": [
+      "1. input an integer m",
+      "2. find the remainder of m * 13 when divided by 77",
+      "3. set result to m if m is at least 0 and less than 77; otherwise, set result to 0",
+      "4. print 1"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

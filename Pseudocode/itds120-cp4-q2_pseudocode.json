@@ -1,0 +1,72 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "read rows from the input file",
+      "remove commas and turn each row into numbers",
+      "square every number in each row",
+      "write each squared row to the output file with commas between values",
+      "read the output file",
+      "display the contents of the output file"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "008",
+    "Pseudocode": [
+      "1.input the input file",
+      "2.process each line as an integer",
+      "3.square every number and keep the answers in a list",
+      "4.open the output file",
+      "5.write the text output.txt into it"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "013",
+    "Pseudocode": [
+      "1.input file lines",
+      "2.turn each line into a group of numbers",
+      "3.for every number, calculate its square and write the numbers on separate lines with commas",
+      "4.open the output file and display the result"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "014",
+    "Pseudocode": [
+      "input file",
+      "set output = empty collection",
+      "check each line in file",
+      "add line to output",
+      " display output"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "016",
+    "Pseudocode": [
+      "1. input numbers from the input file",
+      "2. remove commas and convert numbers to integers",
+      "3. square each number and keep the squared values as text",
+      "4. write values to the output file in three comma-separated rows",
+      "5. first row has values 1 through 4",
+      "6. second row has values 5 through 8",
+      "7. third row has values 9 through 12",
+      "8. open the output file again and display the contents"
+    ],
+    "reference_student_id": "student_005"
+  },
+  {
+    "User ID": "020",
+    "Pseudocode": [
+      "1.open the input and set up the output file as needed",
+      "2.for each line, split it into the values indicated by the commas",
+      "3.apply the squaring operation to each number",
+      "4.show the resulting values and write them to the output",
+      "5.join the values with commas, leaving the ending as appropriate",
+      "6.close the input file when finished"
+    ],
+    "reference_student_id": "student_002"
+  }
+]

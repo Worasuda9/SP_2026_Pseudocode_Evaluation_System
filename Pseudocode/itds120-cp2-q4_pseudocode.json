@@ -1,0 +1,70 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode": [
+      "take input values until the input is -1",
+      "store all values except -1",
+      "arrange the stored values from largest to smallest",
+      "display the third value with a dash",
+      "display the second value with a dash",
+      "display the first value with a dash"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "002",
+    "Pseudocode": [
+      "1.input numbers until the input is -1, without including -1",
+      "2.arrange the numbers from largest to smallest",
+      "3.display the third-largest number with a dash before it",
+      "4.display the second-largest number with a dash before it",
+      "5.display the largest number with a dash before it"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "008",
+    "Pseudocode": [
+      "1.input numbers until -1, do not store -1",
+      "2.arrange the numbers from largest to smallest",
+      "3.display a minus sign with the third number, then the second number, then the first number"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "012",
+    "Pseudocode": [
+      "1.input team names until -1",
+      "2.arrange the team names in reverse alphabetical order",
+      "3.display the third, second, and first names with a dash"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "032",
+    "Pseudocode": [
+      "input numbers",
+      "check condition 1 while number != -1",
+      "if condition 1 is true",
+      "add number to collection",
+      "sort collection from smallest to largest",
+      "input next number",
+      "check condition 2 if number = -1",
+      "if condition 2 is true",
+      "display - 4th number",
+      "display - 5th number",
+      "display - 6th number"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "072",
+    "Pseudocode": [
+      "1. input values until -1",
+      "2. sort the collection after each new value",
+      "3. starting with the fourth item, check each value",
+      "4. if value not seen, scan the remaining items, mark it as seen, and print it with a dash"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

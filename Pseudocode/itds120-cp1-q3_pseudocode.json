@@ -1,0 +1,100 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode": [
+      "take input as the temperature, humidity, and wind values",
+      "calculate the index as temperature + humidity/10 - wind/5",
+      "round the index to 1 decimal place, using round such as round(x,1) to round variable x to 1 decimal place",
+      "input temperature",
+      "a input humidity",
+      "input wind",
+      "display round(index, 1)",
+      "if index is below 20, display COLD",
+      "if index is 20 up to but not including 25, display COOL",
+      "if index is 25 up to but not including 30, display WARM",
+      "if index is 30 up to but not including 35, display HOT",
+      "if index is 35 or higher, display EXTREME HEAT"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "018",
+    "Pseudocode": [
+      "1.input temperature t",
+      "2.input humidity h",
+      "3.input wind w",
+      "4.calculate the index i = t + h/10 - w/5",
+      "5.display the index rounded to one decimal place",
+      "6.if the index is below 20, display COLD",
+      "7.if the index is from 20 up to 25, display COOL",
+      "8.if the index is from 25 up to 30, display WARM",
+      "9.if the index is from 30 up to 35, display HOT",
+      "10.if otherwise, display EXTREME HEAT"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "054",
+    "Pseudocode": [
+      "1.input temperature humidity wind values",
+      "2.calculate the index as temperature plus humidity divided by 10, minus wind divided by 5",
+      "3.if the index is below 20, display COLD",
+      "4.if the index is from 20 up to below 25, display COOL",
+      "5.if the index is from 25 up to below 30, display WARM",
+      "6.if the index is from 30 up to below 35, display HOT",
+      "7.if the index is 35 or higher, display EXTREME HEAT",
+      "8.display the result"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "083",
+    "Pseudocode": [
+      "input temperature t, height h, and wind value w",
+      "set index = t + ( h remainder 10 ) - ( w remainder 5 )",
+      "check condition 1 if index < 20",
+      "if condition 1 is true",
+      "display index rounded to 1 decimal and COLD",
+      "check condition 2 if index >= 20 and index < 25",
+      "if condition 2 is true",
+      "display index rounded to 1 decimal and COOL",
+      "check condition 3 if index >= 25 and index < 30",
+      "if condition 3 is true",
+      "display index rounded to 1 decimal and WARM",
+      "check condition 4 if index >= 30 and index < 35",
+      "if condition 4 is true",
+      "display index rounded to 1 decimal and HOT",
+      "check condition 5 if index >= 35",
+      "if condition 5 is true",
+      "display index rounded to 1 decimal and EXTREME HEAT"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "085",
+    "Pseudocode": [
+      "1.input temperature humidity wind speed",
+      "2.calculate the index as temperature plus humidity divided by 10, minus wind speed divided by 5",
+      "3.if the index is below 20, display the index rounded to one decimal and COLD",
+      "4.if the index is from 20 up to below 25, display the index and COOL",
+      "5.if the index is from 25 up to below 30, display the index rounded to one decimal and WARM",
+      "6.if the index is from 30 up to below 35, display the index rounded to one decimal and HOT",
+      "7.if the index is 35 or higher, display the index rounded to one decimal and EXTREME HEAT"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "100",
+    "Pseudocode": [
+      "1. input t, h, and w",
+      "2. set index = t + h/10 − w/5 and round to 1 decimal place",
+      "3. print the index",
+      "4. if index is less than 20, print COLD",
+      "5. if index is at least 20 and less than 25, print COOL",
+      "6. if index is at least 25 and less than 30, print WARM",
+      "7. if index is at least 30 and less than 35, print HOT",
+      "8. if index is at least 35, print EXTREME HEAT"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

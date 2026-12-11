@@ -1,0 +1,76 @@
+[
+  {
+    "User ID": "001",
+    "Pseudocode": [
+      "take input as the number of rooms and each room's name and temperature in Fahrenheit",
+      "convert the temperature of each room from Fahrenheit to Celsius using (F - 32) * 5 / 9",
+      "keep the rooms where the converted temperature is greater than 30°C",
+      "convert each selected room into the text: room name has temperature",
+      "display the original room data",
+      "display the resulting text list"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "013",
+    "Pseudocode": [
+      "1.input number of rooms n",
+      "2.input room name and temperature in Fahrenheit for each room",
+      "3.convert Fahrenheit to Celsius (F - 32) × 5/9",
+      "4.if the temperature is greater than 30°C, keep the room",
+      "5.make a message saying room [name] has temperature [temperature] fahrenheit",
+      "6.display the original rooms and the list of messages"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "024",
+    "Pseudocode": [
+      "input number of rooms",
+      "record room name and temperature in Fahrenheit for each room",
+      "check each room if its temperature converted to Celsius >= 30",
+      "if condition is true",
+      "create message with room name and Fahrenheit temperature",
+      "keep room",
+      " display room list",
+      " display messages for hot rooms"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "028",
+    "Pseudocode": [
+      "1.input room name temperature",
+      "2.if the last temperature − 32 × 5 ÷ 9 is greater than 30, keep all rooms",
+      "3.if the condition is false, keep none",
+      "4.for every kept room, add room {n:name} has temperature {n:temp} fahrenheit",
+      "5.display the original room list and the resulting list"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "066",
+    "Pseudocode": [
+      "input number of rooms",
+      "collect room name and temperature for each room",
+      "for every room",
+      "convert temperature from Fahrenheit to Celsius",
+      "check condition if temperature > 30",
+      "if condition is true",
+      "store room name in results",
+      "display room information and results"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "113",
+    "Pseudocode": [
+      "1. input number of rooms, room names, and temperatures in Fahrenheit",
+      "2. convert each temperature to Celsius",
+      "3. keep rooms where temperature is greater than 30 Celsius",
+      "4. create a message for each hot room with its name and Fahrenheit temperature",
+      "5. print the room list and messages"
+    ],
+    "reference_student_id": "student_005"
+  }
+]

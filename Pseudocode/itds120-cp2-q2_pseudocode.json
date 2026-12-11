@@ -1,0 +1,87 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "take input as the number of applicants and 4 scores for each applicant",
+      "input number of applicants",
+      "input scores for each applicant",
+      "input the 4 weights and acceptable score limit",
+      "for each applicant, calculate the total weighted score using each score and its matching weight",
+      "if the weighted score is at least the acceptable score limit, add the applicant number to the accepted list",
+      "display the accepted applicant numbers",
+      "if nobody passes, display \"NO ACCEPTABLE APPLICANT\""
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "024",
+    "Pseudocode": [
+      "1.input number of applicants h",
+      "2.input 4 scores for each applicant",
+      "3.input 4 weighting values",
+      "4.for every applicant, multiply each score by its matching weight",
+      "5.add the 4 weighted scores",
+      "6.if the total is at least 75, keep the applicant number",
+      "7.if no applicant number is kept, display NO ACCEPTABLE APPLICANT",
+      "8.otherwise, display the kept applicant numbers"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "031",
+    "Pseudocode": [
+      "1.input applicant each provide 4 point values. Store all applicant points in ptpoint",
+      "2.input 4 weighting values in mses, then get the passing score passpoint",
+      "3.for every applicant, calculate ttp by adding the applicant’s jth point times the jth weight, store each total in avgpoint",
+      "4.if the total is high enough, store the applicant number in pp_pass",
+      "5.if pp_pass has no applicants, display NO ACCEPTABLE APPLICANT",
+      "6.otherwise display the accepted applicant numbers"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "039",
+    "Pseudocode": [
+      "input number of applicants",
+      "input 4 point values for each applicant",
+      "input 4 rating values and passing point",
+      "for every applicant",
+      "calculate weighted score using points and ratings",
+      "store score in A",
+      "set A = empty",
+      "check condition 1 if A has no applicants",
+      "if condition 1 is true",
+      "display \"NO ACCEPTABLE APPLICANT\"",
+      "check condition 2 if A has applicants",
+      "if condition 2 is true",
+      "display A"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "041",
+    "Pseudocode": [
+      "1. input number of applicants, four subject scores, four subject weights, and required total score",
+      "2. save each applicant's scores as p1, p2, p3, and p4",
+      "3. for each applicant, multiply the scores by their weights",
+      "4. when calculating English, use the weighted math score",
+      "5. if the total score minus the required score is greater than 0, add the applicant number to the result",
+      "6. print the accepted applicant numbers",
+      "7. if no applicants accepted, print `NO ACCEPTABLE APPLICANT`"
+    ],
+    "reference_student_id": "student_005"
+  },
+  {
+    "User ID": "096",
+    "Pseudocode": [
+      "1.input the number of applicants, n",
+      "2.input four scores for each applicant",
+      "3.input the weights for the four grades",
+      "4.for each applicant, set the total using the scores one at a time",
+      "5.for each score, clear the sum and combine the total with the corresponding weight",
+      "6.if the resulting sum is 75 or more, display the applicant and the sum",
+      "7.when all applicants have been checked, display “NO ACCEPTABLE APPLICANT”"
+    ],
+    "reference_student_id": "student_002"
+  }
+]

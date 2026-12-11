@@ -1,0 +1,79 @@
+[
+  {
+    "User ID": "002",
+    "Pseudocode": [
+      "input text lines",
+      "keep entering text lines until the line is F",
+      "count the lines that are exactly code, CODE, or Code",
+      "if the count is at least 1 display \"The\" followed by the count and \"% is Zion.\"",
+      "otherwise display \"Wake up, Neo... The Matrix has you.\""
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "008",
+    "Pseudocode": [
+      "1.input values in a until F appears",
+      "2.if a value is code, Code, or CODE, increase count and save the value in x",
+      "3.if x is empty, display the Matrix message",
+      "4.if x is not empty, display that len(x)% is Zion"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "012",
+    "Pseudocode": [
+      "1.input values until input is F",
+      "2.store the earlier inputs",
+      "3.if the last input is code, CODE, or Code, increase the count and display The count% is Zion",
+      "4.otherwise display Wake up, Neo... The Matrix has you"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "044",
+    "Pseudocode": [
+      "set count = 0",
+      "set accepted values = code, CODE, Code",
+      "input value",
+      "check condition 1 if value != F",
+      "if condition 1 is true",
+      "store value in A",
+      "input next value",
+      "check each value in A",
+      "check condition 2 if value is not code, CODE or Code",
+      "if condition 2 is true",
+      "display \"Wake up, Neo... The Matrix has you.\"",
+      "stop checking",
+      "check condition 3 if value is in A",
+      "if condition 3 is true",
+      "set count = count + 1",
+      "display current percentage message for Zion"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "045",
+    "Pseudocode": [
+      "take some input as a word",
+      "continue taking the word until F is entered",
+      "set count to something starting at 0",
+      "if the word matches code in one of the expected forms",
+      "display the Zion message using the count as a percent",
+      "increase count in the usual way",
+      "otherwise display the Matrix wake-up message and exit the repetition"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "099",
+    "Pseudocode": [
+      "1. input text",
+      "2. if text is exactly F, stop",
+      "3. if text is code, CODE, or Code, set p to 1; otherwise p stays 0",
+      "4. if p is 0, print \"Wake up, Neo... The Matrix has you.\"",
+      "5. otherwise, print \"The p% is Zion.\""
+    ],
+    "reference_student_id": "student_005"
+  }
+]

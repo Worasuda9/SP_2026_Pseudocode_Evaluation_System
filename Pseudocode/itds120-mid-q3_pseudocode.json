@@ -1,0 +1,103 @@
+[
+  {
+    "User ID": "007",
+    "Pseudocode": [
+      "take input as the bit values until the value is -1",
+      "get the width from the bit values",
+      "build the top row by adding a leading space if the first bit is 1",
+      "add a space between bits when their values change",
+      "repeat each bit across the width, using underscores for 1 and spaces for 0",
+      "add a final space if the last bit is 1",
+      "build the bottom row in the same way, using | for the required markers",
+      "repeat each bit across the width, using underscores for 0 and spaces for 1",
+      "display the top row",
+      "display the bottom row"
+    ],
+    "reference_student_id": "student_001"
+  },
+  {
+    "User ID": "013",
+    "Pseudocode": [
+      "1.input 0/1 values until -1, then input step",
+      "2.create rows r1 and r2 with blank segments",
+      "3.if value is 1, put underscore in r1 and blanks in r2, otherwise put blanks in r1 and underscore in r2",
+      "4.if the value changes, add a space to the upper row and a bar to the lower row",
+      "5.if the last value is 1, add the ending space and bar",
+      "6.if the first value is 1, add the starting space and bar",
+      "7.display r1 and r2"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "019",
+    "Pseudocode": [
+      "1.input bit values until the value is -1",
+      "2.input the segment width w",
+      "3.make a display sequence from the bit values",
+      "4.if two neighboring bits are different, put a separator between them",
+      "5.if the first or last bit is 1, put a separator at that edge",
+      "6.make the top row and bottom row",
+      "7.in the top row, show underscores for 1s and spaces for 0s",
+      "8.in the bottom row, show underscores for 0s and spaces for 1s",
+      "9.display separators as | on the bottom row and spaces on the top row",
+      "10.display both rows"
+    ],
+    "reference_student_id": "student_002"
+  },
+  {
+    "User ID": "027",
+    "Pseudocode": [
+      "1.input wave values until -1",
+      "2.get the width of each section",
+      "3.for the top row, display underscores for sections with value 1 and spaces for sections with value 0, adding spaces at edges or beside 0",
+      "4.for the bottom row, display vertical bars at the beginning and end of sections with value 1, and underscores for sections with value 0",
+      "5.display the two rows"
+    ],
+    "reference_student_id": "student_003"
+  },
+  {
+    "User ID": "047",
+    "Pseudocode": [
+      "input bits until bit = -1",
+      "remove -1",
+      "input width",
+      "make row 1",
+      "check bit if bit = 0",
+      "if bit is 0",
+      "leave blank section width",
+      "reset group",
+      "check bit if bit = 1",
+      "if bit is 1",
+      "if group is beginning",
+      "leave one blank space",
+      "draw underscore section width",
+      "display row 1",
+      "make row 2",
+      "remember previous bit group",
+      "check bit if bit = 1 and group is beginning",
+      "draw vertical bar",
+      "check bit if bit = 1 and group is not beginning",
+      "leave blank section width",
+      "check bit if bit = 0 and previous bit is 1",
+      "leave blank section",
+      "draw vertical bar",
+      "draw underscore section width",
+      "check bit if bit = 0 and previous bit is not 1",
+      "draw underscore section width",
+      "draw vertical bar"
+    ],
+    "reference_student_id": "student_004"
+  },
+  {
+    "User ID": "113",
+    "Pseudocode": [
+      "1. input numbers until -1, then input width",
+      "2. for the first line, if number is 0, print spaces across the width",
+      "3. if number is 1, print one space, underscores across the width, and one space",
+      "4. keep everything on the same line, then move to the next line",
+      "5. for the second line, if number is 0, print underscores across the width",
+      "6. if number is 1, print a vertical bar, spaces across the width, and another vertical bar"
+    ],
+    "reference_student_id": "student_005"
+  }
+]
