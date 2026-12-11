@@ -1,0 +1,3 @@
+# Dependencies for the Streamlit app; NumPy is installed in the test-runner Docker image.
+streamlit>=1.40,<2
+pandas>=2.2,<4
